@@ -1,0 +1,12 @@
+# Data — download from Kaggle; too large to commit
+data/*.csv
+
+# Kaggle credentials — never commit
+kaggle.json
+.kaggle/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
