@@ -1,4 +1,4 @@
-# Olist E-Commerce Analysis with SQL
+# E-Commerce Sales Analysis with SQL
 
 A SQL analysis of ~100K orders from **Olist**, a Brazilian e-commerce marketplace (2016–2018),
 answering twelve business questions about revenue, geography, payments, delivery, and customer
